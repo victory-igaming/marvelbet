@@ -13,8 +13,35 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Ludo Players",
-  description: "Premium Gaming Experience",
+  title:
+    "Marvelbet Sports Betting and Casino in Bangladesh | MarvelBet 2026",
+
+  description:
+    "Marvelbet offers premium sports betting and online casino games in Bangladesh with live casino, slots, cricket betting, and secure gaming experience. Licensed by Curacao eGaming and designed for modern online players.",
+
+  keywords: [
+    "marvelbet",
+    "marvelbet bangladesh",
+    "marvelbet casino",
+    "sports betting bangladesh",
+    "online casino bangladesh",
+    "cricket betting",
+    "live casino",
+    "slot games",
+    "sportsbook",
+    "online betting",
+    "casino games",
+    "teen patti",
+    "aviator game",
+    "real cash games",
+    "mobile betting app",
+    "curacao egaming",
+    "live dealer games",
+    "bangladesh betting site",
+    "online gaming platform",
+    "marvelbet 2026",
+  ],
+ 
 };
 
 export default function RootLayout({

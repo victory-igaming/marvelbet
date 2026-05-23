@@ -128,7 +128,9 @@ function PhoneScreen({
 
         <p className="mt-3 text-sm leading-6 text-neutral-500">{desc}</p>
 
-        <button className="mt-5 w-full rounded-xl bg-red-600 py-3 text-sm font-black text-white">
+        <button className="mt-5 w-full rounded-xl bg-red-600 py-3 text-sm font-black text-white"
+         onClick={() => window.open("https://indno1g.com/?menuId=fishing", "_blank", "noopener,noreferrer")}
+        >
           {button}
         </button>
       </div>
@@ -222,9 +224,15 @@ useEffect(() => {
               <Menu size={18} />
             </button>
 
+ <a 
+              href="https://indno1.com?popup=login" 
+              target="_blank" 
+              rel="noopener noreferrer"              
+              title="MARVEL BET PLAY Join"
+            >
             <button className="rounded-xl bg-amber-500 px-5 py-3 text-sm font-black text-black shadow-[0_0_30px_rgba(245,158,11,0.25)] transition hover:scale-105">
               JOIN NOW
-            </button>
+            </button></a>
           </div>
         </div>
       </header>
@@ -313,10 +321,15 @@ useEffect(() => {
               Our platform experience combines advanced interface technology
               with structured compliance-first operational standards.
             </p>
-
+ <a 
+              href="https://indno1.com?popup=login" 
+              target="_blank" 
+              rel="noopener noreferrer"              
+              title="MARVEL BET Explore Platform"
+            >
             <button className="mt-10 rounded-2xl bg-amber-500 px-8 py-4 font-black text-black shadow-[0_0_40px_rgba(245,158,11,0.25)] transition hover:scale-105">
               Explore Platform
-            </button>
+            </button></a>
           </div>
         </div>
       </section>
@@ -529,10 +542,17 @@ useEffect(() => {
                     <div className="mt-2 rounded-xl border px-4 py-3 text-sm">
                       🪙 20 Coins
                     </div>
-
-                    <button className="mt-5 w-full rounded-xl bg-amber-400 py-3 font-black text-black">
+            <a 
+              href="https://indno1.com?popup=login" 
+              target="_blank" 
+              rel="noopener noreferrer"              
+              title="Marvel Bet Continue"
+            >
+                    <button className="mt-5 w-full rounded-xl bg-amber-400 py-3 font-black text-black"
+                     onClick={() => window.open("https://indno1g.com/?menuId=crash", "_blank", "noopener,noreferrer")}
+                    >
                       Continue
-                    </button>
+                    </button></a>
                   </div>
                 )}
 
@@ -569,10 +589,14 @@ useEffect(() => {
                 <button className="rounded-xl bg-neutral-300 py-3 text-sm font-black">
                   Back
                 </button>
-
-                <button className="rounded-xl bg-amber-400 py-3 text-sm font-black text-black">
-                  Play Now
-                </button>
+                
+               
+                <button 
+                    className="rounded-xl bg-amber-400 py-3 text-sm font-black text-black"
+                    onClick={() => window.open("https://indno1g.com/?menuId=crash", "_blank", "noopener,noreferrer")}
+                  >
+                    Play Now
+                  </button>
               </div>
             </div>
           </div>
@@ -638,9 +662,15 @@ useEffect(() => {
             </div>
           </div>
 
+           <a 
+              href="https://indno1.com?popup=promotions" 
+              target="_blank" 
+              rel="noopener noreferrer"              
+              title="Marvel Bet Continue"
+            >
           <button className="mt-14 rounded-2xl border border-amber-500/30 px-8 py-4 font-bold text-amber-500 transition hover:bg-amber-500 hover:text-black">
             Learn More
-          </button>
+          </button></a>
         </div>
       </section>
 
